@@ -1,0 +1,66 @@
+{
+  "config": {
+    "max_packet_bytes": 65536,
+    "secret_token": "VSC-IRON-GATE-2026",
+    "tcp_port": 3000,
+    "udp_port": 9999
+  },
+  "logs": [
+    "[21:37:22] [BENCHMARK-DONE] Workload finished in 71.34s! Matches: 9828.",
+    "[21:37:16] [FAULT-RESCUE] Recovered Chunk #395 from disconnected node 100.123.209.96:40184.",
+    "[21:37:16] [DISCONNECT] Node 100.123.209.96:40184 connection lost (timed out).",
+    "[21:37:12] [IRON-GATE] Edge Node 100.81.62.74:57474 authenticated and entered standby pool.",
+    "[21:37:10] [IRON-GATE] Edge Node 100.123.209.96:40184 authenticated and entered standby pool.",
+    "[21:36:56] [FAULT-RESCUE] Recovered Chunk #389 from disconnected node 100.81.62.74:64151.",
+    "[21:36:49] [IRON-GATE] Edge Node 100.81.62.74:64151 authenticated and entered standby pool.",
+    "[21:36:40] [FAULT-RESCUE] Recovered Chunk #306 from disconnected node 100.81.62.74:51265.",
+    "[21:36:24] [IRON-GATE] Edge Node 100.81.62.74:51265 authenticated and entered standby pool.",
+    "[21:36:20] [FAULT-RESCUE] Recovered Chunk #122 from disconnected node 100.81.62.74:62859.",
+    "[21:36:20] [FAULT-RESCUE] Recovered Chunk #72 from disconnected node 100.123.209.96:37350.",
+    "[21:36:20] [DISCONNECT] Node 100.123.209.96:37350 connection lost (timed out).",
+    "[21:36:10] [DEPLOY] Dispatched 10,000,000 elements (500 chunks of 20,000) | Vector: 'GGTAC'",
+    "[21:36:00] [C2-CONFIG] Updated Config -> TCP:3000 | UDP:9999 | MaxBytes:65536 B | Token:'VSC-IRON-GATE-2026'",
+    "[21:35:54] [IRON-GATE] Edge Node 100.123.209.96:37350 authenticated and entered standby pool.",
+    "[21:35:49] [IRON-GATE] Edge Node 100.81.62.74:62859 authenticated and entered standby pool.",
+    "[21:35:27] [SYSTEM] ACI C2 Orchestrator initialized. Iron Gate Zero-Trust active."
+  ],
+  "mission": {
+    "chunk_size": 20000,
+    "chunks_completed": 500,
+    "compressed_bytes_sent": 3172208,
+    "elapsed_time": 71.33909010887146,
+    "raw_bytes_sent": 10132209,
+    "start_time": 1795968370.7399335,
+    "status": "COMPLETED",
+    "target_mutation": "GGTAC",
+    "total_bases": 10000000,
+    "total_chunks": 500,
+    "total_mutations_found": 9828
+  },
+  "nodes": {
+    "100.123.209.96:37350": {
+      "solved": 4,
+      "status": "DEAD"
+    },
+    "100.123.209.96:40184": {
+      "solved": 5,
+      "status": "DEAD"
+    },
+    "100.81.62.74:51265": {
+      "solved": 183,
+      "status": "DEAD"
+    },
+    "100.81.62.74:57474": {
+      "solved": 109,
+      "status": "ONLINE (STANDBY)"
+    },
+    "100.81.62.74:62859": {
+      "solved": 117,
+      "status": "DEAD"
+    },
+    "100.81.62.74:64151": {
+      "solved": 82,
+      "status": "DEAD"
+    }
+  }
+}
